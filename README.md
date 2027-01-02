@@ -1,5 +1,5 @@
 <div align="center">
-<img width="596" height="181" alt="Habits Banner" src="https://github.com/user-attachments/assets/9ce1e617-063b-445e-8a03-4bd8aada7357" />
+<img width="596" height="181" alt="Habits Banner" src="https://github.com/user-attachments/assets/f203b160-c073-44e0-8636-7ca8e9d3f460" />
 
 </div>
 
